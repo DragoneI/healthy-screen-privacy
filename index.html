@@ -27,6 +27,7 @@
   p, li { font-size:.98rem; }
   ul { padding-left:20px; }
   a { color:var(--accent); word-break:break-word; }
+  .notice { background:linear-gradient(135deg,var(--accent),var(--accent2)); color:#fff; padding:12px 16px; border-radius:14px; font-weight:600; margin:12px 0; }
   footer { text-align:center; color:var(--muted); font-size:.85rem; padding:0 16px 32px; }
 </style>
 </head>
@@ -48,6 +49,7 @@
 <!-- ================= ENGLISH ================= -->
 <section class="doc" id="en">
   <p><strong>Last updated: December 15, 2026</strong></p>
+  <p class="notice">This app uses Google AdMob to display advertisements.</p>
   <p>This Privacy Policy applies to the Android app <strong>Healthy Screen</strong> (the "App"), published by <strong>Nexprime-group</strong>. It explains what information the App handles, how it is used and with whom it may be shared.</p>
 
   <h2>1. Summary</h2>
@@ -92,6 +94,7 @@
 <!-- ================= FRANÇAIS ================= -->
 <section class="doc" id="fr" hidden>
   <p><strong>Dernière mise à jour : 15 décembre 2026</strong></p>
+  <p class="notice">Cette application utilise Google AdMob pour afficher des publicités.</p>
   <p>Les présentes règles de confidentialité s'appliquent à l'application Android <strong>Healthy Screen</strong> (l'« Application »), publiée par <strong>Nexprime-group</strong>. Elles expliquent quelles informations l'Application traite, comment elles sont utilisées et avec qui elles peuvent être partagées.</p>
 
   <h2>1. Résumé</h2>
@@ -145,7 +148,6 @@
     document.getElementById('btn-fr').classList.toggle('active', l === 'fr');
     document.documentElement.lang = l;
   }
-  if ((navigator.language || '').toLowerCase().indexOf('fr') === 0) { setLang('fr'); }
 </script>
 </body>
 </html>
